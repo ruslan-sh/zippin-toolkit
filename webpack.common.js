@@ -6,7 +6,6 @@ module.exports = {
         app: "./src/app/index.tsx",
         "apps/encounters": "./src/apps/encounters/index.ts",
         "apps/calendar": "./src/apps/calendar/index.tsx",
-        "apps/map-editor": "./src/apps/map-editor/index.ts",
         "apps/token-maker": "./src/apps/token-maker/index.ts",
     },
     module: {
@@ -38,25 +37,21 @@ module.exports = {
             chunks: ["apps/calendar"],
         }),
         new HtmlWebpackPlugin({
-            template: "./src/apps/map-editor/index.ejs",
-            filename: "apps/map-editor/index.html",
-            chunks: ["apps/map-editor"],
-        }),
-        new HtmlWebpackPlugin({
             template: "./src/apps/token-maker/index.html",
             filename: "apps/token-maker/index.html",
             chunks: ["apps/token-maker"],
         }),
         ...[
-            ["fantasy-calendar", "calendar"],
-            ["encounter-difficulty-calculator", "encounters"],
-            ["map-drawing-tool", "map-editor"],
+            ["fantasy-calendar", "../apps/calendar/"],
+            ["encounter-difficulty-calculator", "../apps/encounters/"],
+            ["map-drawing-tool", "https://ruslan-sh.github.io/ttprg-map-editor/"],
+            ["apps/map-editor", "https://ruslan-sh.github.io/ttprg-map-editor/"],
         ].map(
-            ([previousPath, app]) =>
+            ([previousPath, target]) =>
                 new HtmlWebpackPlugin({
                     template: "./src/app/redirect.ejs",
                     filename: `${previousPath}/index.html`,
-                    target: `../apps/${app}/`,
+                    target,
                     chunks: [],
                 }),
         ),

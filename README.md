@@ -13,6 +13,8 @@ tabletop role-playing games.
   [open app](https://ruslan-sh.github.io/zippin-toolkit/apps/calendar/)
 - [Encounter Difficulty Calculator](docs/encounters/) —
   [open app](https://ruslan-sh.github.io/zippin-toolkit/apps/encounters/)
+- [Map Drawing Tool](https://github.com/ruslan-sh/ttprg-map-editor) —
+  [open app](https://ruslan-sh.github.io/ttprg-map-editor/)
 
 ## Development
 
@@ -28,8 +30,8 @@ npm run lint:styles
 ```
 
 All dependencies and commands are managed from the repository root. The build
-produces one deployable `dist/` artifact containing the landing page and every
-tool.
+produces one deployable `dist/` artifact with the landing page, the local tools,
+and redirects to the Map Drawing Tool.
 
 Generated files in `dist/` should not be edited directly.
 
