@@ -44,8 +44,8 @@ module.exports = {
         ...[
             ["fantasy-calendar", "../apps/calendar/"],
             ["encounter-difficulty-calculator", "../apps/encounters/"],
-            ["map-drawing-tool", "https://ruslan-sh.github.io/ttprg-map-editor/"],
-            ["apps/map-editor", "https://ruslan-sh.github.io/ttprg-map-editor/"],
+            ["map-drawing-tool", "https://ruslan-sh.github.io/ttrpg-map-editor/"],
+            ["apps/map-editor", "https://ruslan-sh.github.io/ttrpg-map-editor/"],
         ].map(
             ([previousPath, target]) =>
                 new HtmlWebpackPlugin({

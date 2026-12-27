@@ -13,8 +13,8 @@ tabletop role-playing games.
   [open app](https://ruslan-sh.github.io/zippin-toolkit/apps/calendar/)
 - [Encounter Difficulty Calculator](docs/encounters/) —
   [open app](https://ruslan-sh.github.io/zippin-toolkit/apps/encounters/)
-- [Map Drawing Tool](https://github.com/ruslan-sh/ttprg-map-editor) —
-  [open app](https://ruslan-sh.github.io/ttprg-map-editor/)
+- [Map Drawing Tool](https://github.com/ruslan-sh/ttrpg-map-editor) —
+  [open app](https://ruslan-sh.github.io/ttrpg-map-editor/)
 
 ## Development
 

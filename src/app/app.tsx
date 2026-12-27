@@ -26,7 +26,7 @@ export const App: FunctionalComponent = () => (
             description="Calculate party XP thresholds and rank a custom encounter."
           />
           <ToolCard
-            link="https://ruslan-sh.github.io/ttprg-map-editor/"
+            link="https://ruslan-sh.github.io/ttrpg-map-editor/"
             title="Map Drawing Tool"
             icon="grid_on"
             description="Paint a color-coded hex map and export it as a PNG image."
